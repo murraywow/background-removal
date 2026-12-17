@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# Keep personal media and generated results out of version control.
+/input/*
+!/input/.gitkeep
+/output/*
+!/output/.gitkeep
